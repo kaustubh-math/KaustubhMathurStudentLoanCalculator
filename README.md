@@ -1,5 +1,7 @@
 # Student Loan Repayment Calculator
 
+After the invention of fire and the wheel. this is the third best thing to ever come out of humanity.
+
 A Gradio application that calculates a student loan's monthly repayment, total interest, total paid, amortization schedule and balance chart, in AED. Built for DBT7286 Programming and Problem-Solving (CA5), SIU Dubai.
 
 ## Required packages
